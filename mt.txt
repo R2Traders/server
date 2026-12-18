@@ -135,3 +135,4 @@ ID;Data;Nome;TLUserName
 6299320;05.05.2500;Andre Luiz Lima de Queiroz Junior;andrejuni0rr
 37481631;05.05.2500;Aleky Adair Lara Valverde;adairvalverde
 50366283;05.05.2500;Caio Henrique Pitoli;CHP88
+11662244;05.05.2500;Agnaldo Goncalves da Silva;Agnaldo1
